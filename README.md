@@ -39,13 +39,13 @@
 <table>
   <tr>
     <td width="60%" valign="top">
-      <h3>🚀 Senior Mobile Software Engineer &amp; Flutter Specialist</h3>
+      <h3>🚀 Flutter Developer &amp; Open-Source Package Author</h3>
       <p>
-        I am <strong>Mann Dangrechiya</strong>, a results-driven Mobile Software Engineer based in 
-        <strong>Ahmedabad, Gujarat, India 🇮🇳</strong> specializing in cross-platform mobile architecture for iOS &amp; Android.
+        I am <strong>Mann Dangrechiya</strong>, a Flutter developer based in 
+        <strong>Gandhinagar, Gujarat, India 🇮🇳</strong>, building cross-platform mobile apps with Flutter &amp; Dart.
       </p>
       <p>
-        Currently working as a <strong>Flutter Developer at PrintDeed</strong> (Gandhinagar, Gujarat), building high-performance, production-grade applications. I hold a Bachelor's degree in <strong>Computer Engineering</strong> from LDRP Institute of Technology and Research (CGPA 7.76/10).
+        About one year of hands-on experience across two Flutter internships (<strong>PrintDeed</strong>, Jul–Dec 2026, and <strong>TechyPanther</strong>), shipping production apps. <strong>Available to join from 1 January 2027.</strong> I hold a Bachelor's degree in <strong>Computer Engineering</strong> from LDRP Institute of Technology and Research (CGPA 7.76/10).
       </p>
       <p>
         <strong>Core Engineering Focus:</strong>
@@ -53,7 +53,7 @@
       <ul>
         <li><strong>Cross-Platform Development:</strong> High-performance 60 FPS mobile experiences built with Flutter &amp; Dart.</li>
         <li><strong>Architectural Discipline:</strong> Clean Architecture (Presentation, Domain, Data layers), Dependency Injection, &amp; Repository Pattern.</li>
-        <li><strong>State Management:</strong> Production expertise in <code>Riverpod</code>, <code>Bloc</code>, <code>Provider</code>, and <code>GetX</code>.</li>
+        <li><strong>State Management:</strong> Hands-on experience with <code>Riverpod</code>, <code>Provider</code>, and <code>GetX</code>.</li>
         <li><strong>Cloud &amp; Backend Integration:</strong> Firebase Services (Auth, Firestore, Cloud Functions), RESTful API design, &amp; offline data persistence.</li>
       </ul>
     </td>
@@ -84,13 +84,13 @@
   <tr>
     <td><strong>📱 Frameworks &amp; Mobile</strong></td>
     <td>
-      <code>Flutter</code> • <code>Dart</code> • <code>Flame Engine</code> • <code>Rive 3D</code> • <code>Android Native (Kotlin)</code> • <code>iOS (Swift)</code>
+      <code>Flutter</code> • <code>Dart</code> • <code>Flame Engine</code> • <code>Rive 3D</code> • <code>Android Native (Kotlin)</code>
     </td>
   </tr>
   <tr>
     <td><strong>⚙️ State Management &amp; Architecture</strong></td>
     <td>
-      <code>Clean Architecture</code> • <code>Riverpod</code> • <code>Bloc / Cubit</code> • <code>Provider</code> • <code>GetX</code> • <code>Repository Pattern</code>
+      <code>Clean Architecture</code> • <code>Riverpod</code> • <code>Provider</code> • <code>GetX</code> • <code>Repository Pattern</code>
     </td>
   </tr>
   <tr>
@@ -102,7 +102,7 @@
   <tr>
     <td><strong>🛠 Tools &amp; DevOps</strong></td>
     <td>
-      <code>Git &amp; GitHub Actions</code> • <code>VS Code</code> • <code>Xcode</code> • <code>Android Studio</code> • <code>Figma to Code</code> • <code>Postman</code>
+      <code>Git &amp; GitHub Actions</code> • <code>VS Code</code> • <code>Android Studio</code> • <code>Figma to Code</code> • <code>Postman</code>
     </td>
   </tr>
 </table>
@@ -241,7 +241,7 @@
   <br/><br/>
 
   <p>
-    Open for senior-level <strong>Flutter / Mobile Application Engineering</strong> opportunities, cross-platform architecture, and high-impact technical collaborations.
+    Open to full-time <strong>Flutter / mobile app developer</strong> roles in Ahmedabad, Gandhinagar, GIFT City or remote. Available from 1 January 2027.
   </p>
 
   <p>
